@@ -1,0 +1,79 @@
+{
+  "component": "R",
+  "version": "1.0-draft.1",
+  "status": "provisional",
+  "elements": [
+    {
+      "id": "selfregulation",
+      "rank": 1,
+      "label": "Autocontrol",
+      "description": "Reglarea impulsurilor și comportamentului.",
+      "negative": "Mi-am gestionat impulsurile necorespunzător.",
+      "positive": "Mi-am gestionat impulsurile constructiv.",
+      "active": true
+    },
+    {
+      "id": "communication",
+      "rank": 2,
+      "label": "Comunicare",
+      "description": "Felul în care am comunicat.",
+      "negative": "Am comunicat într-un mod neconstructiv.",
+      "positive": "Am comunicat constructiv.",
+      "active": true
+    },
+    {
+      "id": "action",
+      "rank": 3,
+      "label": "Acțiune",
+      "description": "Comportamentul concret în situație.",
+      "negative": "Am acționat într-un mod neconstructiv.",
+      "positive": "Am acționat constructiv.",
+      "active": true
+    },
+    {
+      "id": "adaptation",
+      "rank": 4,
+      "label": "Adaptare",
+      "description": "Ajustarea la situație.",
+      "negative": "M-am adaptat cu dificultate, într-un mod neconstructiv.",
+      "positive": "M-am adaptat constructiv.",
+      "active": true
+    },
+    {
+      "id": "engagement",
+      "rank": 5,
+      "label": "Implicare",
+      "description": "Modul de participare la situație.",
+      "negative": "M-am implicat într-un mod neadecvat situației.",
+      "positive": "M-am implicat adecvat situației.",
+      "active": true
+    },
+    {
+      "id": "decision",
+      "rank": 6,
+      "label": "Decizie",
+      "description": "Alegerea răspunsului.",
+      "negative": "Am luat o decizie pe care o consider neconstructivă.",
+      "positive": "Am luat o decizie pe care o consider constructivă.",
+      "active": true
+    },
+    {
+      "id": "attitude",
+      "rank": 7,
+      "label": "Atitudine",
+      "description": "Poziționarea comportamentală față de situație.",
+      "negative": "Am adoptat o atitudine neconstructivă.",
+      "positive": "Am adoptat o atitudine constructivă.",
+      "active": true
+    },
+    {
+      "id": "coping",
+      "rank": 8,
+      "label": "Gestionare",
+      "description": "Strategia de gestionare a experienței.",
+      "negative": "Am gestionat experiența într-un mod neconstructiv.",
+      "positive": "Am gestionat experiența constructiv.",
+      "active": true
+    }
+  ]
+}

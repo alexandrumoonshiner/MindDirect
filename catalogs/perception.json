@@ -1,0 +1,79 @@
+{
+  "component": "P",
+  "version": "1.0-draft.1",
+  "status": "provisional",
+  "elements": [
+    {
+      "id": "safety",
+      "rank": 1,
+      "label": "Siguranță",
+      "description": "Interpretarea siguranței situației.",
+      "negative": "Interpretez situația ca amenințătoare.",
+      "positive": "Interpretez situația ca sigură.",
+      "active": true
+    },
+    {
+      "id": "fairness",
+      "rank": 2,
+      "label": "Echitate",
+      "description": "Interpretarea corectitudinii.",
+      "negative": "Consider că sunt tratat nedrept.",
+      "positive": "Consider că sunt tratat corect.",
+      "active": true
+    },
+    {
+      "id": "progress",
+      "rank": 3,
+      "label": "Progres",
+      "description": "Interpretarea evoluției către un obiectiv.",
+      "negative": "Percep un blocaj sau regres.",
+      "positive": "Percep un progres.",
+      "active": true
+    },
+    {
+      "id": "belonging",
+      "rank": 4,
+      "label": "Apartenență",
+      "description": "Interpretarea acceptării sociale.",
+      "negative": "Mă consider respins.",
+      "positive": "Mă consider acceptat.",
+      "active": true
+    },
+    {
+      "id": "control",
+      "rank": 5,
+      "label": "Control",
+      "description": "Interpretarea posibilității de a influența situația.",
+      "negative": "Consider că pierd controlul.",
+      "positive": "Consider că am control.",
+      "active": true
+    },
+    {
+      "id": "predictability",
+      "rank": 6,
+      "label": "Predictibilitate",
+      "description": "Interpretarea gradului de certitudine.",
+      "negative": "Consider situația imprevizibilă.",
+      "positive": "Consider situația previzibilă.",
+      "active": true
+    },
+    {
+      "id": "value",
+      "rank": 7,
+      "label": "Valoare",
+      "description": "Interpretarea valorii personale sau a contribuției.",
+      "negative": "Consider că valoarea mea este diminuată.",
+      "positive": "Consider că valoarea mea este recunoscută.",
+      "active": true
+    },
+    {
+      "id": "opportunity",
+      "rank": 8,
+      "label": "Oportunitate",
+      "description": "Interpretarea posibilităților viitoare.",
+      "negative": "Percep o posibilitate pierdută sau limitată.",
+      "positive": "Percep o posibilitate favorabilă.",
+      "active": true
+    }
+  ]
+}
