@@ -1,0 +1,79 @@
+{
+  "component": "E",
+  "version": "1.0-draft.1",
+  "status": "provisional",
+  "elements": [
+    {
+      "id": "joy",
+      "rank": 1,
+      "label": "Dispoziție",
+      "description": "Dimensiunea afectivă tristețe–bucurie.",
+      "negative": "Simt tristețe.",
+      "positive": "Simt bucurie.",
+      "active": true
+    },
+    {
+      "id": "trust",
+      "rank": 2,
+      "label": "Încredere",
+      "description": "Dimensiunea afectivă neîncredere–încredere.",
+      "negative": "Simt neîncredere.",
+      "positive": "Simt încredere.",
+      "active": true
+    },
+    {
+      "id": "calm",
+      "rank": 3,
+      "label": "Liniște",
+      "description": "Dimensiunea afectivă teamă–liniște.",
+      "negative": "Simt teamă sau neliniște.",
+      "positive": "Simt liniște.",
+      "active": true
+    },
+    {
+      "id": "surprise",
+      "rank": 4,
+      "label": "Surpriză",
+      "description": "Valența emoțională a surprizei.",
+      "negative": "Simt o surpriză neplăcută.",
+      "positive": "Simt o surpriză plăcută.",
+      "active": true
+    },
+    {
+      "id": "connection",
+      "rank": 5,
+      "label": "Conectare",
+      "description": "Trăirea izolării sau apropierii.",
+      "negative": "Simt singurătate sau distanțare.",
+      "positive": "Simt apropiere.",
+      "active": true
+    },
+    {
+      "id": "acceptance",
+      "rank": 6,
+      "label": "Acceptare",
+      "description": "Dimensiunea afectivă aversiune–acceptare.",
+      "negative": "Simt aversiune sau dezgust.",
+      "positive": "Simt acceptare afectivă.",
+      "active": true
+    },
+    {
+      "id": "tension",
+      "rank": 7,
+      "label": "Tensiune",
+      "description": "Dimensiunea afectivă furie–destindere.",
+      "negative": "Simt furie sau iritare.",
+      "positive": "Simt destindere.",
+      "active": true
+    },
+    {
+      "id": "anticipation",
+      "rank": 8,
+      "label": "Anticipare",
+      "description": "Valența afectivă a așteptării.",
+      "negative": "Simt îngrijorare în anticipare.",
+      "positive": "Simt speranță sau entuziasm.",
+      "active": true
+    }
+  ]
+}

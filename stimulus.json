@@ -1,0 +1,79 @@
+{
+  "component": "S",
+  "version": "1.0-draft.1",
+  "status": "provisional",
+  "elements": [
+    {
+      "id": "relations",
+      "rank": 1,
+      "label": "Relații",
+      "description": "Interacțiuni cu alte persoane.",
+      "negative": "Am întâmpinat o interacțiune dificilă.",
+      "positive": "Am beneficiat de o interacțiune favorabilă.",
+      "active": true
+    },
+    {
+      "id": "tasks",
+      "rank": 2,
+      "label": "Sarcini",
+      "description": "Activități și responsabilități.",
+      "negative": "O sarcină mi-a creat dificultăți.",
+      "positive": "O sarcină mi-a oferit condiții favorabile.",
+      "active": true
+    },
+    {
+      "id": "performance",
+      "rank": 3,
+      "label": "Performanță",
+      "description": "Rezultate și realizări.",
+      "negative": "Am întâmpinat un rezultat nefavorabil.",
+      "positive": "Am obținut un rezultat favorabil.",
+      "active": true
+    },
+    {
+      "id": "environment",
+      "rank": 4,
+      "label": "Mediu",
+      "description": "Condiții fizice și împrejurări.",
+      "negative": "Mediul mi-a creat disconfort.",
+      "positive": "Mediul mi-a oferit condiții favorabile.",
+      "active": true
+    },
+    {
+      "id": "time",
+      "rank": 5,
+      "label": "Timp",
+      "description": "Termene, ritm și disponibilitate.",
+      "negative": "Am întâmpinat constrângeri de timp.",
+      "positive": "Am beneficiat de timp suficient.",
+      "active": true
+    },
+    {
+      "id": "rules",
+      "rank": 6,
+      "label": "Reguli",
+      "description": "Norme, proceduri și așteptări externe.",
+      "negative": "O regulă mi-a creat dificultăți.",
+      "positive": "O regulă m-a sprijinit.",
+      "active": true
+    },
+    {
+      "id": "body",
+      "rank": 7,
+      "label": "Corp",
+      "description": "Senzații și stări fizice.",
+      "negative": "Am resimțit disconfort fizic.",
+      "positive": "Am resimțit confort sau vitalitate.",
+      "active": true
+    },
+    {
+      "id": "thoughts",
+      "rank": 8,
+      "label": "Gânduri",
+      "description": "Gânduri, amintiri și anticipări spontane.",
+      "negative": "Un gând mi-a creat dificultăți.",
+      "positive": "Un gând mi-a oferit sprijin.",
+      "active": true
+    }
+  ]
+}
